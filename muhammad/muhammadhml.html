@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us Farm Best Agro Nigeria Limited</title>
+    
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* CSS STYLING - PROFESSIONAL UPGRADE */
+        :root {
+            --agri-green: #0B2B1A;   /* Deep Forest Green */
+            --gold: #D4AF37;         /* Harvest Gold */
+            --ivory: #FDFDFB;        /* Background */
+            --text: #1A1A1A;
+        }
+
+        body { margin: 0; font-family: 'Inter', sans-serif; background: var(--ivory); color: var(--text); overflow-x: hidden; }
+
+        /* Navigation Styles (Loaded from navbar.html) */
+        .navbar { background: white; padding: 15px 0; position: fixed; width: 100%; top: 0; z-index: 2000; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo img { height: 50px; }
+        .brand-text { display: flex; flex-direction: column; }
+        .main-name { color: var(--agri-green); font-weight: 800; font-size: 20px; line-height: 1; }
+        .sub-name { color: var(--gold); font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--agri-green); font-weight: 600; font-size: 15px; }
+        .nav-cta { background: var(--agri-green); color: white !important; padding: 10px 22px; border-radius: 4px; }
+
+        /* Hero Section */
+        .hero { 
+            height: 90vh; 
+            background: linear-gradient(rgba(11, 43, 26, 0.8), rgba(11, 43, 26, 0.8)), 
+                        url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?q=80&w=2000');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+        }
+        .hero h1 { font-size: clamp(32px, 6vw, 65px); margin-bottom: 20px; }
+        .hero p { font-size: 20px; max-width: 700px; margin: 0 auto 40px; opacity: 0.9; }
+
+        /* Contact Section */
+        .contact-grid { 
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; padding: 100px 20px; max-width: 1200px; margin: 0 auto; 
+        }
+        .card { 
+            background: white; padding: 50px; text-align: center; 
+            border: 1px solid #eee; text-decoration: none; color: var(--text); 
+            transition: 0.3s; 
+        }
+        .card:hover { transform: translateY(-10px); border-color: var(--gold); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        .card i { font-size: 40px; color: var(--agri-green); margin-bottom: 20px; }
+
+        /* Floating Action Buttons */
+        .floating-actions { position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 3000; }
+        .f-btn { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: 0.3s; text-decoration: none;}
+        .f-whatsapp { background: #25D366; }
+        .f-mail { background: var(--gold); }
+        .f-btn:hover { transform: scale(1.15); }
+
+        /* Footer Styles (Loaded from footer.html) */
+        .footer-section { background: var(--agri-green); color: white; padding: 80px 20px 40px; margin-top: 50px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
+        .footer-bottom { text-align: center; margin-top: 60px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; opacity: 0.6; font-size: 13px; }
+        .gold-text { color: var(--gold); }
+        .footer-section ul { list-style: none; padding: 0; line-height: 2; }
+        .footer-section a { color: white; text-decoration: none; opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <!-- NAV PLACEHOLDER -->
+    <div id="nav-placeholder"></div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <section class="hero">
+            <div style="padding: 20px;">
+                <span style="color:var(--gold); font-weight:700; letter-spacing:2px;">NIGERIA'S TRUSTED PARTNER</span>
+                <h1>FARM BEST AGRO<br>NIG. LTD.</h1>
+                <p>Leading the agricultural revolution with premium seeds and expert consultancy by Muhammad Musbahu Musa.</p>
+                <a href="#direct-contact" class="nav-cta" style="text-decoration:none; padding:15px 35px;">Contact Muhammad Directly</a>
+            </div>
+        </section>
+
+        <section id="direct-contact" class="nav-container">
+            <div class="contact-grid">
+                <!-- WHATSAPP -->
+                <a href="https://wa.me/+2348031967096?text=I visited your site and saw all about Farm Best Agro Nig. Ltd, so, I want
+            to chat you on that" class="card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp Chat</h3>
+                    <p>Immediate support and quick seed inquiries.</p>
+                    <strong style="color:var(--gold)">CHAT NOW &rarr;</strong>
+                </a>
+
+                <!-- EMAIL -->
+                <a href="farmbestagro85@gmail.com" class="card">
+                    <i class="fa-regular fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>Contact Muhammad for Official quotes and business proposals.</p>
+                    <strong style="color:var(--gold)">SEND EMAIL &rarr;</strong>
+                </a>
+
+                <!-- SMS -->
+                <a href="sms:+2348031967096" class="card">
+                    <i class="fa-solid fa-comment-sms"></i>
+                    <h3>Direct SMS</h3>
+                    <p>Contact our technical team via text message.</p>
+                    <strong style="color:var(--gold)">SEND SMS &rarr;</strong>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FLOATING BUTTONS -->
+    <div class="floating-actions">
+        <a href="https://wa.me/+234 803 196 7096" class="f-btn f-whatsapp" title="WhatsApp Muhammad">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="farmbestagro@yahoo.com" class="f-btn f-mail" title="Email Muhammad">
+            <i class="fa-regular fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- FOOTER PLACEHOLDER -->
+    <div id="footer-placeholder"></div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // LOAD EXTERNAL NAV AND FOOTER
+        document.addEventListener("DOMContentLoaded", function() {
+            // Fetch and Inject Navbar
+            fetch('navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('nav-placeholder').innerHTML = data;
+                })
+                .catch(err => console.error("Error loading navbar:", err));
+
+            // Fetch and Inject Footer
+            fetch('footer.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('footer-placeholder').innerHTML = data;
+                })
+                .catch(err => console.error("Error loading footer:", err));
+        });
+
+        // Toggle Mobile Menu
+        function toggleMenu() {
+            const links = document.getElementById('nav-links');
+            if (links.style.display === "flex") {
+                links.style.display = "none";
+            } else {
+                links.style.display = "flex";
+                links.style.flexDirection = "column";
+                links.style.position = "absolute";
+                links.style.top = "70px";
+                links.style.left = "0";
+                links.style.width = "100%";
+                links.style.background = "white";
+                links.style.padding = "20px";
+            }
+        }
+    </script>
+</body>
+</html>

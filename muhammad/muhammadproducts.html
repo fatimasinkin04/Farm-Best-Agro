@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seed Catalog | Farm Best Agro Nigeria Limited</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --agri-green: #0B2B1A;
+            --gold: #D4AF37;
+            --ivory: #FDFDFB;
+            --text: #1A1A1A;
+        }
+
+        body { margin: 0; font-family: 'Inter', sans-serif; background: var(--ivory); color: var(--text); padding-top: 100px; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+        /* Header */
+        .page-header { text-align: center; padding: 80px 0; background: var(--agri-green); color: white; margin-bottom: 50px; }
+        .page-header h1 { font-size: 45px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        .page-header p { opacity: 0.8; font-size: 18px; max-width: 600px; margin: 0 auto; }
+
+        /* Grid */
+        .product-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+            gap: 30px; 
+            margin-bottom: 100px;
+        }
+
+        /* Card */
+        .product-card { 
+            background: white; 
+            border: 1px solid #eee; 
+            display: flex; 
+            flex-direction: column;
+            transition: 0.3s;
+        }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,0,0,0.1); border-color: var(--gold); }
+
+        /* Slider */
+        .slider-wrapper {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+        .slides-container {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+        .slide { min-width: 100%; height: 100%; }
+        .slide img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Arrows */
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(11, 43, 26, 0.7);
+            color: var(--gold);
+            border: none;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+        }
+        .slider-btn:hover { background: var(--agri-green); }
+        .prev-btn { left: 0; }
+        .next-btn { right: 0; }
+
+        /* Info */
+        .p-content { padding: 25px; flex-grow: 1; display: flex; flex-direction: column; }
+        .p-cat { color: var(--gold); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; }
+        .p-content h3 { margin: 10px 0; color: var(--agri-green); font-size: 22px; }
+        .p-content p { font-size: 14px; color: #555; line-height: 1.6; margin-bottom: 20px; height: 60px; overflow: hidden; }
+
+        .p-meta { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 10px; 
+            padding-top: 15px; 
+            border-top: 1px solid #f0f0f0;
+            margin-top: auto;
+        }
+        .meta-item { font-size: 12px; font-weight: 700; color: var(--agri-green); }
+        .meta-item i { color: var(--gold); margin-right: 5px; }
+
+        .buy-btn {
+            margin-top: 20px;
+            background: var(--agri-green);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+        .buy-btn:hover { background: var(--gold); }
+
+        @media (max-width: 768px) { .container { padding: 0 20px; } .product-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div id="nav-placeholder"></div>
+
+    <header class="page-header">
+        <h3>FARM BEST AGRO NIG. LTD.</h3>
+        <h1>Our Full Seed Catalog</h1>
+        <p>15 Premium certified varieties for high-performance farming.</p>
+    </header>
+
+    <div class="container">
+        <div class="product-grid">
+
+            <!-- 1. OKRA SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./okra 1.jpg"></div>
+                         <div class="slide"><img src="./okra 4.jpg"></div>
+                        <div class="slide"><img src="./okra 5.jpg"></div>
+                        <div class="slide"><img src="./okra 6.jpg"></div>
+                        <div class="slide"><img src="./okra 7.jpg"></div>
+                        <div class="slide"><img src="./okra 2.jpg"></div>
+                        <div class="slide"><img src="./okra 3.jpg"></div>
+                       
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Vegetable</span>
+                    <h3>Okra Seed</h3>
+                    <p>High-branching variety with tender green pods. Excellent for fresh market sales.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-clock"></i> 45 Days</div><div class="meta-item"><i class="fas fa-seedling"></i> High Yield</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Okra Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 2. SAMMAZ 51 -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./sammaz 51 2.jpg"></div>
+                        <div class="slide"><img src="./sammaz 51.jpg"></div>
+                        <div class="slide"><img src="./sammaz 51 3.jpg"></div>
+                        <div class="slide"><img src="./sammaz 51 4.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Hybrid Maize</span>
+                    <h3>Sammaz 51</h3>
+                    <p>White hybrid maize. Highly drought-tolerant and resistant to Striga.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-clock"></i> 100 Days</div><div class="meta-item"><i class="fas fa-chart-line"></i> 9 Tons/Hec</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Sammaz 51 Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 3. YELLOW MAIZE -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./yellow maize.jpg"></div>
+                        <div class="slide"><img src="./yellow maize seed.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Maize</span>
+                    <h3>Yellow Maize Seed</h3>
+                    <p>Bio-fortified variety rich in Vitamin A. Essential for poultry and nutrition.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-heart"></i> Vitamin A</div><div class="meta-item"><i class="fas fa-clock"></i> 90 Days</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Yellow Maize Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 4. SAMMAZ 15 -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./sammaz 15.jpg"></div>
+                    
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Hybrid Maize</span>
+                    <h3>Sammaz 15</h3>
+                    <p>Ideal for Northern Guinea Savanna. Extremely high potential yield.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-clock"></i> 115 Days</div><div class="meta-item"><i class="fas fa-chart-line"></i> 8 Tons/Hec</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Sammaz 15 Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 5. WHEAT SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?q=80&w=600"></div>
+                        <div class="slide"><img src="./wheat seed.jpg"></div>
+                        
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Cereal</span>
+                    <h3>Wheat Seed</h3>
+                    <p>Premium bread-making wheat. Adapted for Nigerian cool-season cultivation.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-wheat-awn"></i> High Gluten</div><div class="meta-item"><i class="fas fa-snowflake"></i> Cool Season</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Wheat Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 6. SORGHUM SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./sorghum seed 2.jpg"></div>
+                        <div class="slide"><img src="./sorghum 1.jpg"></div>
+                        <div class="slide"><img src="./sorghum 3.jpg"></div>  
+                        <div class="slide"><img src="./white sorghum.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Cereal</span>
+                    <h3>Sorghum Seed</h3>
+                    <p>Highly drought-resistant. Perfect for industrial brewing and flour.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-sun"></i> Drought Hardy</div><div class="meta-item"><i class="fas fa-clock"></i> 110 Days</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Sorghum Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 7. SOYA BEANS -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./soya beans seed.jpg"></div>
+                    
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Legume</span>
+                    <h3>Soya Beans Seeds</h3>
+                    <p>High oil content and non-shattering pods. Improves soil nitrogen levels.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-oil-can"></i> High Oil</div><div class="meta-item"><i class="fas fa-leaf"></i> Soil Booster</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Soya Beans Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 8. COWPEA SEEDS -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./cowpea 1.jpg"></div>
+                        
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Legume</span>
+                    <h3>Cowpea Seeds</h3>
+                    <p>Fast-maturing beans. Highly resistant to aphids and Striga pests.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-clock"></i> 70 Days</div><div class="meta-item"><i class="fas fa-shield"></i> Pest Resistant</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Cowpea Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 9. ONION SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?q=80&w=600"></div>
+                        <div class="slide"><img src="./onion seed 2.jpg"></div>
+                         <div class="slide"><img src="./onion seed 3.jpg"></div>
+                          <div class="slide"><img src="./onion 4.jpg"></div>
+                        <div class="slide"><img src="./onion seed.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Vegetable</span>
+                    <h3>Onion Seed</h3>
+                    <p>Red Creole variety with excellent bulb size and long storage life.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-box"></i> Good Storage</div><div class="meta-item"><i class="fas fa-ruler"></i> Uniform Bulbs</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Onion Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 10. PRO VITAMIN MILLET -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./pro vitamin millet seed.jpg"></div>
+                       </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Bio-fortified</span>
+                    <h3>Pro Vitamin Millet</h3>
+                    <p>Fortified with Iron and Zinc. Resilient in very arid and sandy soils.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-heart"></i> Nutritious</div><div class="meta-item"><i class="fas fa-cloud-sun"></i> Arid Ready</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Pro Vitamin Millet Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 11. CABBAGE SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./cabbage seed 2.jpg"></div>
+                        <div class="slide"><img src="./cabbage.jpg"></div>
+                        
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Vegetable</span>
+                    <h3>Cabbage Seed</h3>
+                    <p>F1 Hybrid producing heavy, dense heads. Resistant to black rot disease.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-weight-hanging"></i> 2.5kg+ Heads</div><div class="meta-item"><i class="fas fa-clock"></i> 75 Days</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Cabbage Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 12. RICE SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./rice seed.jpg"></div>
+                        <div class="slide"><img src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?q=80&w=600"></div>
+                        
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Cereal</span>
+                    <h3>Rice Seed</h3>
+                    <p>Faro 44 / Faro 52. Excellent milling quality with high farmer preference.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-water"></i> Lowland/Upland</div><div class="meta-item"><i class="fas fa-chart-line"></i> 7-8 Tons/Hec</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Rice Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+
+<!-- 12. SWEET PEPPER SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./sweet pepper 1.jpg"></div>
+                        <div class="slide"><img src="./sweet pepper 2.jpg"></div>
+                        <div class="slide"><img src="./sweet pepper 3.jpg"></div>
+                        <div class="slide"><img src="./sweet pepper 4.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Sweet Pepper</span>
+                    <h3>Sweet Pepper</h3>
+                    <p>Faro 44 / Faro 52. Excellent vegetable quality with high farmer preference.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-water"></i> Lowland/Upland</div><div class="meta-item"><i class="fas fa-chart-line"></i> 7-8 Tons/Hec</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Rice Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+
+            <!-- 12. TOMATO SEED -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?q=80&w=600"></div>
+                        <div class="slide"><img src="./tomato.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content"> 
+                    <span class="p-cat">Vegetable</span>
+                    <h3>Tomato Seed</h3>
+                    <p>Faro 44 / Faro 52. Excellent Tomato quality with high farmer preference.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-water"></i> Lowland/Upland</div><div class="meta-item"><i class="fas fa-chart-line"></i> 7-8 Tons/Hec</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Tomato Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+
+            <!-- 13. MAIZE SEED (STANDARD) -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./maize 4.jpg"></div>
+                        <div class="slide"><img src="./maize 1.jpg"></div>
+                        <div class="slide"><img src="./maize 2.jpg"></div>
+                        <div class="slide"><img src="./maize 3.jpg"></div>
+                        <div class="slide"><img src="./maize sacks.jpg"></div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Cereal</span>
+                    <h3>Standard Maize Seed</h3>
+                    <p>High-quality Open Pollinated Variety (OPV). Reliable performance for local farms.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-check"></i> OPV Quality</div><div class="meta-item"><i class="fas fa-clock"></i> 90-100 Days</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Standard Maize Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+              <!-- 10. SESAME SEEDS -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./sesame seed.jpg"></div>
+                       </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Bio-fortified</span>
+                    <h3>Sesame Seeds</h3>
+                    <p>Fortified with Iron and Zinc. Resilient in very arid and sandy soils.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-heart"></i> Nutritious</div><div class="meta-item"><i class="fas fa-cloud-sun"></i> Arid Ready</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Sesame Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+
+              <!-- 10. WATERMELON SEEDS -->
+            <div class="product-card">
+                <div class="slider-wrapper">
+                    <div class="slides-container">
+                        <div class="slide"><img src="./watermelon 1.jpg"></div>
+                       </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="p-content">
+                    <span class="p-cat">Bio-fortified</span>
+                    <h3>Watermelon Seeds</h3>
+                    <p>Fortified with Iron and Zinc. Resilient in very arid and sandy soils.</p>
+                    <div class="p-meta"><div class="meta-item"><i class="fas fa-heart"></i> Nutritious</div><div class="meta-item"><i class="fas fa-cloud-sun"></i> Arid Ready</div></div>
+                    <a href="https://wa.me/+2348031967096?text=I want Watermelon Seeds" class="buy-btn">Order Now</a>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        // MULTI-SLIDER LOGIC
+        document.addEventListener('DOMContentLoaded', () => {
+            const sliders = document.querySelectorAll('.slider-wrapper');
+
+            sliders.forEach(slider => {
+                const container = slider.querySelector('.slides-container');
+                const slides = slider.querySelectorAll('.slide');
+                const nextBtn = slider.querySelector('.next-btn');
+                const prevBtn = slider.querySelector('.prev-btn');
+                
+                let counter = 0;
+                const size = 100;
+
+                nextBtn.addEventListener('click', () => {
+                    if (counter >= slides.length - 1) {
+                        counter = 0;
+                    } else {
+                        counter++;
+                    }
+                    container.style.transform = `translateX(${-size * counter}%)`;
+                });
+
+                prevBtn.addEventListener('click', () => {
+                    if (counter <= 0) {
+                        counter = slides.length - 1;
+                    } else {
+                        counter--;
+                    }
+                    container.style.transform = `translateX(${-size * counter}%)`;
+                });
+            });
+
+            // LOAD NAV/FOOTER
+            fetch('navbar.html').then(r => r.text()).then(d => document.getElementById('nav-placeholder').innerHTML = d);
+            fetch('footer.html').then(r => r.text()).then(d => document.getElementById('footer-placeholder').innerHTML = d);
+        });
+    </script>
+</body>
+</html>

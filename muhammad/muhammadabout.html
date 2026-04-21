@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Farm Best Agro Nigeria Limited</title>
+    
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --agri-green: #0B2B1A;
+            --gold: #D4AF37;
+            --ivory: #FDFDFB;
+            --text: #1A1A1A;
+        }
+
+        body { margin: 0; font-family: 'Inter', sans-serif; background: var(--ivory); color: var(--text); line-height: 1.8; }
+
+        /* Navbar Space */
+        #nav-placeholder { height: 80px; }
+
+        /* Hero Section */
+        .about-hero {
+            padding: 100px 20px;
+            background: linear-gradient(rgba(120, 239, 176, 0.8), rgba(11, 43, 26, 0.8)), 
+                        url('./grass\ 2.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        .about-hero h1 { font-size: 50px; margin-bottom: 10px; }
+        .about-hero p { max-width: 700px; margin: 0 auto; font-size: 18px; opacity: 0.9; }
+
+        /* Company Story */
+        .section-container { max-width: 1100px; margin: 80px auto; padding: 0 20px; }
+        .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .story-text h2 { color: var(--agri-green); font-size: 32px; margin-bottom: 20px; }
+        .story-image img { width: 100%; border-radius: 4px; box-shadow: 20px 20px 0 var(--gold); }
+
+        /* CEO PROFILE */
+        .ceo-section { background: white; padding: 100px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
+        .ceo-grid { display: grid; grid-template-columns: 400px 1fr; gap: 60px; max-width: 1100px; margin: 0 auto; padding: 0 20px; align-items: center; }
+        .ceo-image img { width: 100%; border-radius: 10px; filter: grayscale(20%); }
+        .ceo-content h2 { color: var(--agri-green); margin-bottom: 5px; }
+        .ceo-title { color: var(--gold); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 20px; }
+        .signature { font-family: cursive; font-size: 24px; color: var(--agri-green); margin-top: 30px; }
+
+        /* CORE VALUES */
+        .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px; }
+        .value-card { padding: 40px; background: white; border: 1px solid #eee; transition: 0.3s; text-align: center; }
+        .value-card:hover { border-color: var(--gold); transform: translateY(-5px); }
+        .value-card i { font-size: 35px; color: var(--gold); margin-bottom: 20px; }
+        .value-card h3 { color: var(--agri-green); margin-bottom: 15px; }
+
+        @media (max-width: 768px) {
+            .story-grid, .ceo-grid { grid-template-columns: 1fr; }
+            .ceo-grid { text-align: center; }
+            .about-hero h1 { font-size: 36px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV PLACEHOLDER -->
+    <div id="nav-placeholder"></div>
+
+    <!-- Hero -->
+    <section class="about-hero">
+        <h1>Rooted in Integrity</h1>
+        <p>Farm Best Agro Nigeria Limited is committed to redefining agricultural productivity through science, quality, and local expertise.</p>
+    </section>
+
+    <!-- Our Story -->
+    <section class="section-container">
+        <div class="story-grid">
+            <div class="story-text">
+                <h2>Our Mission</h2>
+                <p>Founded with a vision to empower the Nigerian farmer, Farm Best Agro Nigeria Limited provides more than just seeds. We provide the foundation for a prosperous future. We believe that by combining high-yield seed technology with expert field guidance, we can ensure food security for the nation.</p>
+                <p>Today, we serve thousands of farmers across the region, delivering certified inputs that withstand the challenges of our local climate.</p>
+            </div>
+            <div class="story-image">
+                <img src="./grass 1.jpg" alt="Sustainable Farming">
+            </div>
+        </div>
+    </section>
+
+    <!-- CEO Profile -->
+    <section class="ceo-section">
+        <div class="ceo-grid">
+            <div class="ceo-image">
+                <!-- Replace with real photo of Muhammad Musbahu Musa -->
+                <img src="./muhd office.jpg" alt="Muhammad Musbahu Musa" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800'">
+            </div>
+            <div class="ceo-content">
+                <span class="ceo-title">Chairman / CEO</span>
+                <h2>Muhammad Musbahu Musa</h2>
+                <p>As the leader of Farm Best Agro, Muhammad Musbahu Musa brings decades of passion and strategic insight to the agricultural sector. Under his leadership, the company has evolved into a symbol of quality and trust in Nigeria.
+                    <br>
+                    Muhammad Musbahu Musa leads our vision. With an HND in Banking and Finance, membership in the Chartered Institute of Loan and Risk Management, and active involvement with African Food Changemakers and the Advancement Food System & Innovation Center, he drives growth and innovation across the agricultural sector.
+Farm Best Agro Nigeria Limited is a dynamic and forward-thinking agribusiness company specializing in the production, processing, and marketing of premium quality seeds and a wide range of agricultural inputs. The company is committed to delivering improved, certified seeds and reliable farm solutions that enhance crop yield, boost productivity, and promote sustainable agriculture.
+With a strong focus on innovation and excellence, Farm Best Agro Nigeria Limited serves farmers, agribusinesses, and agricultural communities by providing trusted products, expert guidance, and modern farming solutions that drive growth, profitability, and food security.
+
+                </p>
+                <p><em>"Our goal is simple: to make sure every seed planted by a Nigerian farmer results in a harvest that changes their life for the better. We are not just selling seeds; we are growing futures."</em></p>
+                <div class="signature">M. Musbahu Musa</div>
+            </div>
+            <p>The company is led by its Chief Executive Officer (CEO), Muhammad Musbahu Musa, a visionary and results-driven professional with a Higher National Diploma (HND) in Banking and Finance. His strong financial expertise, combined with his deep passion for agriculture, has played a significant role in positioning the company for strategic growth and long-term sustainability.
+Muhammad Musbahu Musa is a distinguished member of the Chartered Institute of Loan and Risk Management, reflecting his proficiency in financial management, risk assessment, and business development. He is also an active member of the African Food Changemakers network, where he contributes to advancing innovative and sustainable food systems across Africa.
+In addition, he serves as a Business Leader at the Advancement Food System and Innovation Center, where he is actively involved in promoting agricultural innovation, modern farming practices, and impactful solutions that enhance productivity within the sector.
+Under his leadership, Farm Best Agro Nigeria Limited continues to thrive as a trusted and reliable brand, dedicated to empowering farmers, improving agricultural productivity, and contributing significantly to national and regional food security.
+</p>
+<img src="./muhd chinese.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="section-container">
+        <h2 style="text-align:center; color: var(--agri-green); font-size: 32px;">Our Core Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <i class="fas fa-seedling"></i>
+                <h3>Quality Excellence</h3>
+                <p>Every bag of seed undergoes rigorous laboratory testing to ensure maximum germination rates.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-handshake"></i>
+                <h3>Farmer Integrity</h3>
+                <p>We build long-term relationships based on honesty and technical support that works.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Innovation</h3>
+                <p>Adopting modern climate-smart techniques to protect our farmers from environmental risks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER PLACEHOLDER -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        // Load external Navbar and Footer
+        document.addEventListener("DOMContentLoaded", function() {
+            fetch('navbar.html').then(r => r.text()).then(d => document.getElementById('nav-placeholder').innerHTML = d);
+            fetch('footer.html').then(r => r.text()).then(d => document.getElementById('footer-placeholder').innerHTML = d);
+        });
+    </script>
+</body>
+</html>

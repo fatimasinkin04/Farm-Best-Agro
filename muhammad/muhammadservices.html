@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Farm Best Agro Nigeria Limited</title>
+    
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --agri-green: #0B2B1A;
+            --gold: #D4AF37;
+            --ivory: #FDFDFB;
+            --text: #1A1A1A;
+            --light-bg: #f9f9f7;
+        }
+
+        body { margin: 0; font-family: 'Inter', sans-serif; background: var(--ivory); color: var(--text); line-height: 1.7; }
+
+        /* Navbar Space */
+        #nav-placeholder { height: 80px; }
+
+        /* Hero Section */
+        .services-hero {
+            padding: 120px 20px;
+            background: linear-gradient(rgba(11, 43, 26, 0.85), rgba(11, 43, 26, 0.85)), 
+                        url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        .services-hero h1 { font-size: 52px; margin-bottom: 15px; }
+        .services-hero p { max-width: 800px; margin: 0 auto; font-size: 20px; opacity: 0.9; font-weight: 300; }
+
+        /* Main Services Grid */
+        .services-container { max-width: 1200px; margin: 80px auto; padding: 0 20px; }
+        
+        .service-row { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 80px; 
+            margin-bottom: 100px; 
+            align-items: center;
+        }
+
+        .service-row:nth-child(even) { direction: rtl; }
+        .service-row:nth-child(even) .service-text { direction: ltr; }
+
+        .service-image img { 
+            width: 100%; 
+            border-radius: 8px; 
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1); 
+        }
+
+        .service-text h2 { color: var(--agri-green); font-size: 34px; margin-bottom: 20px; position: relative; }
+        .service-text h2::after { content: ''; display: block; width: 50px; height: 3px; background: var(--gold); margin-top: 10px; }
+        
+        .service-text p { font-size: 16px; color: #444; margin-bottom: 25px; }
+        
+        .feature-list { list-style: none; padding: 0; margin-bottom: 30px; }
+        .feature-list li { margin-bottom: 12px; display: flex; align-items: center; font-weight: 600; color: var(--agri-green); }
+        .feature-list li i { color: var(--gold); margin-right: 15px; font-size: 18px; }
+
+        .service-cta { 
+            display: inline-block; 
+            padding: 14px 35px; 
+            background: var(--agri-green); 
+            color: white; 
+            text-decoration: none; 
+            font-weight: 700; 
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .service-cta:hover { background: var(--gold); transform: translateY(-3px); }
+
+        /* Methodology Section */
+        .method-section { background: var(--light-bg); padding: 100px 20px; text-align: center; }
+        .method-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 40px; 
+            max-width: 1200px; 
+            margin: 60px auto 0; 
+        }
+        .method-item i { font-size: 40px; color: var(--gold); margin-bottom: 20px; }
+        .method-item h3 { color: var(--agri-green); margin-bottom: 15px; }
+
+        @media (max-width: 850px) {
+            .service-row { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+            .service-row:nth-child(even) { direction: ltr; }
+            .service-text h2::after { margin: 10px auto; }
+            .feature-list li { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV PLACEHOLDER -->
+    <div id="nav-placeholder"></div>
+
+    <section class="services-hero">
+        <div class="nav-container">
+            <h1>FARM BEST AGRO NIGERIA LTD. <br>
+                Comprehensive Agri-Solutions</h1>
+            <p>From laboratory analysis to field implementation, we empower Farm Best Agro partners with technical excellence.</p>
+        </div>
+    </section>
+
+    <div class="services-container">
+        
+        <!-- SERVICE 1: CONSULTANCY -->
+        <div class="service-row">
+            <div class="service-image">
+                <img src="./muhd farm.jpg" alt="Consultancy">
+            </div>
+            <div class="service-text">
+                <h2>Technical Field Consultancy</h2>
+                <p>Muhammad Musbahu Musa and our team of agronomists provide on-site field evaluations to maximize your crop performance and minimize environmental risks.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Crop Rotation Planning</li>
+                    <li><i class="fas fa-check-circle"></i> Pest & Disease Management</li>
+                    <li><i class="fas fa-check-circle"></i> Yield Forecasting</li>
+                </ul>
+                <a href="https://wa.me/+2348031967096?text=I'm interested in Technical Consultancy" class="service-cta">Request Consultant</a>
+            </div>
+        </div>
+
+        <!-- SERVICE 2: SOIL ANALYSIS -->
+        <div class="service-row">
+            <div class="service-image">
+                <img src="./muhd land.jpg" alt="Soil Science">
+            </div>
+            <div class="service-text">
+                <h2>Soil Health & Nutrition</h2>
+                <p>Successful farming starts beneath the surface. We offer detailed soil analysis to ensure you are applying the right inputs for your specific land profile.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> pH & Nutrient Testing</li>
+                    <li><i class="fas fa-check-circle"></i> Fertilizer Recommendations</li>
+                    <li><i class="fas fa-check-circle"></i> Irrigation Advisory</li>
+                </ul>
+                <a href="https://wa.me/+2348031967096?text=I'm interested in Soil Analysis" class="service-cta">Book Soil Test</a>
+            </div>
+        </div>
+
+        <!-- SERVICE 3: SUPPLY CHAIN -->
+        <div class="service-row">
+            <div class="service-image">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800" alt="Supply Chain">
+            </div>
+            <div class="service-text">
+                <h2>Supply Chain & Logistics</h2>
+                <p>For large-scale commercial farms and government projects, we manage the seamless distribution of seeds and inputs across Nigeria.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Bulk Seed Supply</li>
+                    <li><i class="fas fa-check-circle"></i> Warehousing Solutions</li>
+                    <li><i class="fas fa-check-circle"></i> Last-mile Delivery</li>
+                </ul>
+                <a href="farmbestagro85@gmail.com" class="service-cta">Inquire for Bulk Supply</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Methodology -->
+    <section class="method-section">
+        <div class="nav-container">
+            <h2 style="color: var(--agri-green); font-size: 36px;">Our Working Process</h2>
+            <div class="method-grid">
+                <div class="method-item">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>1. Assessment</h3>
+                    <p>We begin with a thorough audit of your farm’s current state and goals.</p>
+                </div>
+                <div class="method-item">
+                    <i class="fas fa-flask"></i>
+                    <h3>2. Analysis</h3>
+                    <p>Laboratory testing and data-driven planning based on local soil conditions.</p>
+                </div>
+                <div class="method-item">
+                    <i class="fas fa-seedling"></i>
+                    <h3>3. Execution</h3>
+                    <p>Provision of premium Farm Best seeds and supervised planting.</p>
+                </div>
+                <div class="method-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>4. Monitoring</h3>
+                    <p>Continuous support through harvest to ensure target yields are met.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER PLACEHOLDER -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        // Load external Navbar and Footer
+        document.addEventListener("DOMContentLoaded", function() {
+            fetch('navbar.html').then(r => r.text()).then(d => document.getElementById('nav-placeholder').innerHTML = d);
+            fetch('footer.html').then(r => r.text()).then(d => document.getElementById('footer-placeholder').innerHTML = d);
+        });
+    </script>
+</body>
+</html>
